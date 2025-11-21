@@ -1,0 +1,33 @@
+{
+  "name": "box-gift",
+  "version": "1.0.0",
+  "description": "Box Gift - Arabic E-commerce Platform for Gifts",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "gifts",
+    "ecommerce",
+    "box-gift",
+    "arabic",
+    "online-shopping",
+    "advertisements"
+  ],
+  "author": "Box Gift Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "pg": "^8.11.3",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
